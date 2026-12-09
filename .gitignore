@@ -1,0 +1,7 @@
+# v7s9-9cfb3d
+.DS_Store
+*.log
+target/
+dist/
+*.gem
+# m2gz-9a73
