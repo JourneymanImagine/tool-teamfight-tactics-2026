@@ -1,0 +1,5 @@
+# tool-teamfight-tactics-2026 gems (build v7s9-9cfb3d)
+source "https://rubygems.org"
+
+gem "rspec"
+# fyrg-2cea
